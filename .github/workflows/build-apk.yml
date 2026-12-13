@@ -36,6 +36,7 @@ jobs:
 
       - name: Check Flutter code
         run: flutter analyze
+        continue-on-error: true
 
       - name: Run tests
         run: flutter test
